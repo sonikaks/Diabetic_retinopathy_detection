@@ -1,0 +1,8 @@
+venv/
+data/
+Messidor-2+EyePac_Balanced/
+models/
+__pycache__/
+*.pyc
+*.h5
+*.pth
